@@ -9,8 +9,9 @@
 
 ## Файли
 - `ШІ_карта_знань.pptx` — презентація, 6 слайдів, мінімум тексту.
+- `ШІ_карта_знань.mp4` — відео 1920×1080, 33 с, 6 слайдів із плавними переходами.
 - `ШІ_інфографіка.png` — односторінкова карта знань (1600×2400).
-- `build_project.py` — скрипт, який генерує обидва файли.
+- `build_project.py`, `build_video.py` — скрипти генерації.
 
 ## Слайди
 1. Титул
@@ -22,6 +23,7 @@
 
 ## Перегенерація
 ```bash
-pip install python-pptx pillow
-python build_project.py
+pip install python-pptx pillow imageio-ffmpeg
+python build_project.py   # PPTX + PNG
+python build_video.py     # MP4
 ```
